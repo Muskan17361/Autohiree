@@ -1,0 +1,6 @@
+{
+  "name": "AutoHire AI",
+  "description": "A streamlined freelancing and hiring platform designed for speed and efficiency, connecting top talent with high-impact projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
